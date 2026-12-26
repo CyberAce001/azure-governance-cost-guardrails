@@ -1,0 +1,16 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+~$*
+# Never commit credentials or local settings
+*.pem
+*.key
+*.env
+.env
+credentials*
+sandbox-credentials*
+# Temporary files
+*.tmp
+*.log
